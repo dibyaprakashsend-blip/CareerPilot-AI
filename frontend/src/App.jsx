@@ -2,6 +2,9 @@
 import { useState } from 'react'
 import './App.css'
 
+// Deployed FastAPI backend URL
+const API_BASE_URL = 'https://careerpilot-ai-backend-ym0u.onrender.com'
+
 function App() {
 
   // Student information
@@ -45,7 +48,7 @@ function App() {
     e.preventDefault()
 
     try {
-      const response = await fetch('http://127.0.0.1:8000/predict', {
+      const response = await fetch(`${API_BASE_URL}/predict`, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json'
@@ -84,7 +87,7 @@ function App() {
 
     try {
       const response = await fetch(
-        `http://127.0.0.1:8000/ask?question=${encodeURIComponent(question)}`,
+        `${API_BASE_URL}/ask?question=${encodeURIComponent(question)}`,
         {
           method: 'POST'
         }
@@ -122,7 +125,7 @@ function App() {
       setResumeAnalysis('')
 
       const response = await fetch(
-        'http://127.0.0.1:8000/analyze-resume',
+        `${API_BASE_URL}/analyze-resume`,
         {
           method: 'POST',
           body: formData
