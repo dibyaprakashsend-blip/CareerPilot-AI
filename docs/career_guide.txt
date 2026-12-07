@@ -1,0 +1,81 @@
+
+CAREER GUIDANCE KNOWLEDGE BASE
+
+1. PLACEMENT PREPARATION
+
+Students should prepare for campus placements by improving:
+- Communication skills
+- Programming skills
+- Problem-solving ability
+- Technical knowledge
+- Logical reasoning
+- Aptitude skills
+
+2. TECHNICAL SKILLS
+
+For software development roles, students should learn:
+- Python or Java
+- Data Structures and Algorithms
+- Object-Oriented Programming
+- Database Management Systems
+- SQL
+- Operating Systems
+- Computer Networks
+
+3. ARTIFICIAL INTELLIGENCE AND MACHINE LEARNING
+
+Students interested in AI and ML should study:
+- Python programming
+- Linear Algebra
+- Statistics and Probability
+- Machine Learning algorithms
+- Deep Learning fundamentals
+- Natural Language Processing
+- Generative AI
+- Large Language Models
+- Retrieval-Augmented Generation
+
+4. RESUME PREPARATION
+
+A good resume should include:
+- Contact information
+- Education
+- Technical skills
+- Projects
+- Internships
+- Certifications
+- Achievements
+
+Students should describe their projects clearly and mention the technologies used.
+
+5. INTERVIEW PREPARATION
+
+Students should prepare:
+- Introduction about themselves
+- Questions about their projects
+- Programming questions
+- Data Structures and Algorithms
+- SQL queries
+- Technical fundamentals
+- HR interview questions
+
+6. PROJECT DEVELOPMENT
+
+Students should build practical projects to demonstrate their knowledge.
+
+Recommended projects:
+- Student Placement Prediction
+- AI Chatbot
+- Resume Analyzer
+- Recommendation System
+- Document Question Answering System
+
+7. CAREER ADVICE
+
+Students should:
+- Practice coding regularly.
+- Build real-world projects.
+- Maintain a strong GitHub profile.
+- Improve communication skills.
+- Participate in internships.
+- Keep learning new technologies.

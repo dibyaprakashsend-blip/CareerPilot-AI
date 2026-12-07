@@ -1,0 +1,247 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f4f6fb;
+  color: #1e293b;
+}
+
+.app {
+  min-height: 100vh;
+}
+
+/* Navbar */
+
+.navbar {
+  width: 100%;
+  background: #172554;
+  color: white;
+  padding: 20px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar h2 {
+  font-size: 25px;
+}
+
+.navbar span {
+  font-size: 14px;
+  color: #cbd5e1;
+}
+
+/* Main section */
+
+.hero {
+  max-width: 1050px;
+  margin: 45px auto;
+  padding: 0 20px;
+}
+
+.hero > h1 {
+  font-size: 34px;
+  text-align: center;
+  color: #172554;
+  margin-bottom: 12px;
+}
+
+.hero > p {
+  text-align: center;
+  color: #64748b;
+  margin-bottom: 35px;
+  line-height: 1.6;
+}
+
+/* Common cards */
+
+.form-card {
+  background: white;
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 5px 22px rgba(0, 0, 0, 0.06);
+  margin-bottom: 30px;
+  border: 1px solid #e2e8f0;
+}
+
+.form-card h2 {
+  color: #172554;
+  font-size: 23px;
+  margin-bottom: 10px;
+}
+
+.form-card > p {
+  color: #64748b;
+  margin-bottom: 22px;
+  line-height: 1.6;
+}
+
+/* Student form */
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+  margin: 25px 0;
+}
+
+.form-grid label {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #334155;
+}
+
+.form-grid input,
+.form-grid select {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  outline: none;
+  background: white;
+  font-size: 14px;
+}
+
+.form-grid input:focus,
+.form-grid select:focus,
+.chatbot input:focus,
+.resume-analyzer input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+/* Buttons */
+
+button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 13px 22px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Chatbot */
+
+.chatbot {
+  margin-top: 30px;
+}
+
+.chatbot form {
+  display: flex;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.chatbot input {
+  flex: 1;
+  min-width: 0;
+  padding: 13px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+}
+
+/* Resume Analyzer */
+
+.resume-analyzer {
+  margin-top: 30px;
+}
+
+.resume-analyzer form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-top: 20px;
+}
+
+.resume-analyzer input[type="file"] {
+  width: 100%;
+  padding: 14px;
+  background: #f8fafc;
+  border: 1px dashed #94a3b8;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+/* AI response */
+
+.answer-box {
+  margin-top: 22px;
+  padding: 22px;
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  border-radius: 10px;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+
+.answer-box h3 {
+  color: #1e40af;
+  margin-bottom: 12px;
+}
+
+.answer-box p {
+  color: #334155;
+  white-space: pre-wrap;
+}
+
+/* Mobile responsive */
+
+@media (max-width: 650px) {
+
+  .navbar {
+    flex-direction: column;
+    gap: 8px;
+    text-align: center;
+    padding: 18px;
+  }
+
+  .hero {
+    margin: 25px auto;
+    padding: 0 14px;
+  }
+
+  .hero > h1 {
+    font-size: 27px;
+  }
+
+  .form-card {
+    padding: 20px;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .chatbot form {
+    flex-direction: column;
+  }
+
+  .chatbot button,
+  .resume-analyzer button {
+    width: 100%;
+  }
+}

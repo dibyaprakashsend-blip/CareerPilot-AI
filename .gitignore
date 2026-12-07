@@ -1,0 +1,26 @@
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.env
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+
+# React / Node
+frontend/node_modules/
+frontend/dist/
+
+# Uploaded resumes
+uploads/
+*.pdf
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
