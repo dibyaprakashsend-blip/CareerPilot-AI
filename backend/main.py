@@ -34,7 +34,8 @@ app.add_middleware(
     CORSMiddleware,
     allow_origins=[
         "http://localhost:5173",
-        "http://127.0.0.1:5173"
+        "http://127.0.0.1:5173",
+        "https://careerpilot-ai-frontend-d76y.onrender.com/"
     ],
     allow_credentials=True,
     allow_methods=["*"],
@@ -254,3 +255,4 @@ def get_job_recommendations(data: JobRequest):
     return {
         "recommendations": recommendations
     }
+
